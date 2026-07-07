@@ -1,6 +1,5 @@
 ---
 title: "Department of Physics"
-slug: "physics"
 description: "A science department focused on experimental learning, analytical thinking, and research curiosity."
 image: "/images/departments/physics.svg"
 headOfDepartment: "Dr. Meera Iyer"

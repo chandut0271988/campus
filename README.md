@@ -110,7 +110,6 @@ Create a Markdown file in `src/content/departments/`:
 ```md
 ---
 title: "Department of Mathematics"
-slug: "mathematics"
 description: "Programs in pure and applied mathematics."
 image: "/images/departments/mathematics.svg"
 headOfDepartment: "Dr. Priya Sharma"
@@ -122,7 +121,7 @@ featured: false
 Write the department page content here.
 ```
 
-The file name controls the URL slug. For example, `mathematics.md` becomes `/departments/mathematics/`.
+The file name controls the URL slug. For example, `mathematics.md` becomes `/departments/mathematics/`, so no separate `slug` field is needed.
 
 ### Add a Faculty Member
 

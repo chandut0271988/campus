@@ -1,6 +1,5 @@
 ---
 title: "Department of Computer Science"
-slug: "computer-science"
 description: "Hands-on programs in programming, data systems, web technologies, and applied computing."
 image: "/images/departments/computer-science.svg"
 headOfDepartment: "Dr. Asha Menon"

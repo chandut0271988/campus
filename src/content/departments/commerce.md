@@ -1,6 +1,5 @@
 ---
 title: "Department of Commerce"
-slug: "commerce"
 description: "Programs in accounting, business studies, economics, taxation, and entrepreneurship."
 image: "/images/departments/commerce.svg"
 headOfDepartment: "Prof. Nikhil Rao"
