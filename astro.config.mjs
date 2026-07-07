@@ -3,8 +3,11 @@ import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import tailwind from '@astrojs/tailwind';
 
+import cloudflare from "@astrojs/cloudflare";
+
 export default defineConfig({
   site: 'https://campus-demo.pages.dev',
+
   integrations: [
     mdx(),
     sitemap(),
@@ -12,5 +15,7 @@ export default defineConfig({
       applyBaseStyles: false,
     }),
   ],
+
   output: 'static',
+  adapter: cloudflare()
 });
