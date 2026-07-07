@@ -1,6 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SectionTitle from '../components/SectionTitle.astro';
+
+const googleFormUrl = 'https://docs.google.com/forms/d/e/1FAIpQLSfEox-8RKq3cYVY62nq_1MF-dQAjDO8Wx3SZ61_4nvAyFVXbA/viewform?embedded=true';
+const googleFormDirectUrl = googleFormUrl.replace('?embedded=true', '');
 ---
 
 <BaseLayout title="Contact" description="Contact details for North Valley College admissions and administration.">
@@ -22,24 +25,24 @@ import SectionTitle from '../components/SectionTitle.astro';
       <p class="mt-4 leading-7 text-slate-700">Monday to Friday, 10:00 AM to 4:00 PM</p>
     </div>
 
-    <form class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm" name="contact" method="post">
-      <div class="grid gap-5">
-        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
-          Name
-          <input class="rounded-md border border-slate-300 px-3 py-3 font-normal" type="text" name="name" autocomplete="name" />
-        </label>
-        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
-          Email
-          <input class="rounded-md border border-slate-300 px-3 py-3 font-normal" type="email" name="email" autocomplete="email" />
-        </label>
-        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
-          Message
-          <textarea class="min-h-36 rounded-md border border-slate-300 px-3 py-3 font-normal" name="message"></textarea>
-        </label>
-        <button class="rounded-md bg-campus-teal px-5 py-3 text-sm font-bold text-white hover:bg-campus-navy" type="submit">
-          Send message
-        </button>
+    <div class="overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm">
+      <div class="flex flex-col gap-3 border-b border-slate-200 p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-campus-ink">Contact form</h2>
+          <p class="mt-1 text-sm text-slate-600">Submit your enquiry through the college Google Form.</p>
+        </div>
+        <a href={googleFormDirectUrl} class="text-sm font-bold text-campus-teal hover:text-campus-ink" target="_blank" rel="noopener noreferrer">
+          Open form
+        </a>
       </div>
-    </form>
+      <iframe
+        src={googleFormUrl}
+        title="North Valley College contact form"
+        class="h-[720px] w-full"
+        loading="lazy"
+      >
+        Loading…
+      </iframe>
+    </div>
   </section>
 </BaseLayout>
