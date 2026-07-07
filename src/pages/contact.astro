@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SectionTitle from '../components/SectionTitle.astro';
+---
+
+<BaseLayout title="Contact" description="Contact details for North Valley College admissions and administration.">
+  <section class="bg-campus-mist">
+    <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
+      <SectionTitle eyebrow="Contact" title="Get in touch" description="Reach the admissions office, administration, or campus help desk." />
+    </div>
+  </section>
+  <section class="mx-auto grid max-w-6xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[0.9fr_1.1fr] lg:px-8">
+    <div class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">
+      <h2 class="text-xl font-bold text-campus-ink">College office</h2>
+      <address class="mt-4 not-italic leading-7 text-slate-700">
+        North Valley College<br />
+        North Valley Road, Greenfield<br />
+        Phone: +91 98765 43210<br />
+        Email: info@northvalley.edu
+      </address>
+      <h2 class="mt-8 text-xl font-bold text-campus-ink">Office hours</h2>
+      <p class="mt-4 leading-7 text-slate-700">Monday to Friday, 10:00 AM to 4:00 PM</p>
+    </div>
+
+    <form class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm" name="contact" method="post">
+      <div class="grid gap-5">
+        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
+          Name
+          <input class="rounded-md border border-slate-300 px-3 py-3 font-normal" type="text" name="name" autocomplete="name" />
+        </label>
+        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
+          Email
+          <input class="rounded-md border border-slate-300 px-3 py-3 font-normal" type="email" name="email" autocomplete="email" />
+        </label>
+        <label class="grid gap-2 text-sm font-semibold text-campus-ink">
+          Message
+          <textarea class="min-h-36 rounded-md border border-slate-300 px-3 py-3 font-normal" name="message"></textarea>
+        </label>
+        <button class="rounded-md bg-campus-teal px-5 py-3 text-sm font-bold text-white hover:bg-campus-navy" type="submit">
+          Send message
+        </button>
+      </div>
+    </form>
+  </section>
+</BaseLayout>
